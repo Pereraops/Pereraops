@@ -32,21 +32,17 @@ My interests lie at the intersection of **Data Science, Artificial Intelligence,
 
 ---
 
+
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+**💻 Programming & Development**
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js,cs,r,php,dart&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,cs,r,php,dart,html,css,react,spring,django,flask&theme=dark" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
 </p>
 
-**Web Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-</p>
-
-**Data Science & Machine Learning**
+**🤖 Data Science, AI & LLMs**
 
 <p>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
@@ -54,12 +50,7 @@ My interests lie at the intersection of **Data Science, Artificial Intelligence,
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square&logo=python&logoColor=white" />
-</p>
-
-**Generative AI, LLMs & AI Agents**
-
-<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
 <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
@@ -67,33 +58,11 @@ My interests lie at the intersection of **Data Science, Artificial Intelligence,
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
 </p>
 
-<sub>RAG • Vector Databases • Embeddings • Prompt Engineering • LLM Integration • AI Agents • Workflow Automation</sub>
-
-**Data Analytics & Business Intelligence**
-
-<p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white" />
-</p>
-
-**Web & Application Development**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,spring,django,flask,fastapi&theme=dark" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-</p>
-
-**Databases & Development Tools**
+**🗄️ Databases & Development Tools**
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,docker,figma,postman,vscode,idea&theme=dark" />
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
 
 ---
